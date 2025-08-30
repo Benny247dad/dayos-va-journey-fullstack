@@ -1,0 +1,131 @@
+.journey-container {
+  max-width: 1200px; /* Slightly wider for better content breathing room on large screens */
+  margin: 0 auto;
+  padding: 3rem 1.5rem; /* Increased padding for a more spacious feel */
+  background-color: var(--neutral-color, #F8F9FA); /* Add a light background for depth */
+}
+
+.timeline {
+  position: relative;
+  max-width: 900px; /* Slightly wider timeline for better readability */
+  margin: 0 auto;
+  padding: 3rem 0;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 6px; /* Thicker line for a bolder, modern look */
+  background: linear-gradient(to bottom, var(--primary-color), var(--accent-color)); /* Gradient for visual interest */
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  margin-left: -3px;
+  border-radius: 3px; /* Subtle rounding on the line */
+}
+
+.milestone {
+  padding: 1.5rem 2rem; /* More padding for content comfort */
+  position: relative;
+  background-color: #fff;
+  border: 1px solid rgba(0, 123, 255, 0.1); /* Softer border with primary color tint */
+  border-radius: 12px; /* Smoother corners */
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; /* Smoother transitions */
+  margin-bottom: 3rem; /* More space between milestones */
+  width: 45%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Subtle shadow for depth */
+}
+
+.milestone:hover {
+  transform: translateY(-5px); /* Lift effect on hover for interactivity */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary-color);
+}
+
+.milestone:nth-child(odd) {
+  left: 0;
+  margin-right: 55%; /* Adjusted for better centering */
+}
+
+.milestone:nth-child(even) {
+  left: 55%;
+}
+
+.milestone::after {
+  content: '';
+  position: absolute;
+  width: 28px; /* Slightly larger dot for prominence */
+  height: 28px;
+  background-color: #fff;
+  border: 5px solid var(--primary-color);
+  top: 20px; /* Aligned better with content */
+  border-radius: 50%;
+  z-index: 1;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.milestone:hover::after {
+  background-color: var(--accent-color); /* Color change on hover for feedback */
+  border-color: var(--primary-color);
+}
+
+.milestone:nth-child(odd)::after {
+  right: -15%; /* Fine-tuned positioning */
+}
+
+.milestone:nth-child(even)::after {
+  left: -15%;
+}
+
+.milestone-content {
+  display: none;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  margin-top: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.3s ease; /* Fade-in for expansion */
+}
+
+.milestone.expanded .milestone-content {
+  display: block;
+  opacity: 1;
+}
+
+/* Mobile responsiveness: Stack vertically with smooth adjustments */
+@media (max-width: 768px) {
+  .timeline::after {
+    left: 25px; /* Shift line slightly for better mobile alignment */
+    width: 5px; /* Slightly thinner on mobile */
+    margin-left: 0;
+  }
+
+  .milestone {
+    width: calc(100% - 50px); /* Adjusted for mobile padding */
+    margin: 0 0 2.5rem 50px; /* Align to right of line with more space */
+    left: 0 !important;
+    border-radius: 10px; /* Slightly smaller radius on mobile */
+  }
+
+  .milestone:nth-child(odd),
+  .milestone:nth-child(even) {
+    margin-right: 0;
+    left: 0;
+  }
+
+  .milestone::after {
+    left: -23px !important; /* Adjusted dot position for mobile */
+    top: 15px;
+  }
+}
+
+/* Additional media query for ultra-wide screens */
+@media (min-width: 1400px) {
+  .journey-container {
+    max-width: 1300px;
+  }
+
+  .timeline {
+    max-width: 1100px;
+  }
+}

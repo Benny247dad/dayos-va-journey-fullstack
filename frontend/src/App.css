@@ -1,0 +1,38 @@
+:root {
+    --primary-color: #007BFF;
+    --accent-color: #28A745;
+    --neutral-light: #F8F9FA;
+    --neutral-dark: #333;
+    --text-color: #495057;
+    --font-family: 'Open Sans', sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--neutral-light);
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3 {
+    color: var(--neutral-dark);
+}
+
+.section-headline {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.section-subtext {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+}
+
+.text-center {
+    text-align: center;
+}

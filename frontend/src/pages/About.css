@@ -1,0 +1,58 @@
+/* ================================
+   About Page Styles
+================================ */
+.about-section {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.about-image {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1.5rem;
+  border: 4px solid var(--accent-color, #4cafef);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-image:hover,
+.about-image:focus {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.about-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+  color: var(--primary-color);
+  line-height: 1.3;
+}
+
+.about-section p {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-color, #444);
+}
+
+/* ================================
+   Responsive
+================================ */
+@media (max-width: 600px) {
+  .about-image {
+    width: 120px;
+    height: 120px;
+  }
+
+  .about-section h2 {
+    font-size: 1.6rem;
+  }
+
+  .about-section p {
+    font-size: 1rem;
+  }
+}

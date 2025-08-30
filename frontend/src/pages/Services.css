@@ -1,0 +1,76 @@
+/* ================================
+   Services Layout
+================================ */
+.services-container {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.services-intro {
+  max-width: 800px;
+  margin: 0 auto 3rem;
+}
+
+.section-subtext {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--text-color, #444);
+  margin-top: 1rem;
+}
+
+/* ================================
+   Services Grid
+================================ */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.service-card {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-card:hover,
+.service-card:focus-within {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.service-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-bottom: 0.75rem;
+}
+
+.service-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-color, #555);
+}
+
+/* ================================
+   CTA
+================================ */
+.services-cta {
+  margin-top: 2rem;
+}
+
+/* ================================
+   Responsive
+================================ */
+@media (max-width: 600px) {
+  .section-subtext {
+    font-size: 1rem;
+  }
+
+  .service-card {
+    padding: 1.5rem;
+  }
+}
