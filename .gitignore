@@ -1,0 +1,12 @@
+# Node.js
+/node_modules
+/package-lock.json
+
+# React
+/frontend/build
+
+# Environment variables
+.env
+
+node_modules/
+.cache/
